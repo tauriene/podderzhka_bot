@@ -31,7 +31,10 @@ async def main():
     setup_dialogs(dp)
     await set_bot_commands(bot)
 
-    await dp.start_polling(bot)
+    try:
+        await dp.start_polling(bot)
+    finally:
+        await bot.session.close()
 
 
 if __name__ == "__main__":
