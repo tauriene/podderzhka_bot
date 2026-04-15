@@ -1,0 +1,17 @@
+[project]
+name = "gsbot"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "aiogram>=3.27.0",
+    "aiogram-dialog>=2.6.0",
+    "google-auth>=2.49.2",
+    "gspread-asyncio>=2.0.0",
+    "pydantic-settings>=2.13.1",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.3.1",
+]

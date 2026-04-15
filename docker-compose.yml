@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    container_name: tg-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./admins.json:/app/admins.json
+      - ./credentials.json:/app/credentials.json
